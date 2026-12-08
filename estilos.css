@@ -204,3 +204,18 @@ figcaption {
     text-align: center;
   }
 }
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.video-grid video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #762344;
+  background-color: #111111;
+}
