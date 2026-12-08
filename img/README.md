@@ -1,0 +1,1 @@
+logo-cetis54.png se recortó de la imagen de asignación compartida por el equipo. imagen1.jpg, imagen2.png e imagen3.bmp son diagramas educativos creados para este sitio; consulta las fuentes de contenido en biblio.html.
