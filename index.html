@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Proyecto Web - Equipo 5</title>
+
+  <!-- Estilos básicos de la página -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eeeeee;
+      color: #222222;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    header {
+      background-color: white;
+      text-align: center;
+      padding: 15px;
+      border-bottom: 4px solid #762344;
+    }
+
+    header img {
+      width: 70px;
+    }
+
+    h1, h2, h3 {
+      color: #762344;
+    }
+
+    nav {
+      background-color: #e5e5e5;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 5px;
+      color: #591a32;
+    }
+
+    main {
+      width: 90%;
+      max-width: 900px;
+      margin: 20px auto;
+    }
+
+    section {
+      background-color: white;
+      border: 1px solid #cccccc;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #777777;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #eeeeee;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 560px;
+      height: 315px;
+      border: 0;
+    }
+
+    input, select, textarea {
+      display: block;
+      width: 95%;
+      max-width: 500px;
+      padding: 8px;
+      margin: 6px 0 12px;
+      font-family: Arial, sans-serif;
+    }
+
+    button {
+      padding: 8px 12px;
+      background-color: #762344;
+      color: white;
+      border: 0;
+    }
+
+    footer {
+      background-color: #e5e5e5;
+      text-align: center;
+      padding: 12px;
+      border-top: 3px solid #762344;
+    }
+
+    .aviso {
+      background-color: #fff4d6;
+      padding: 10px;
+      border: 1px solid #d8c58a;
+    }
+
+    .pendiente {
+      color: #7a4d00;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Encabezado del proyecto -->
+  <header id="inicio">
+    <img src="img/logo-cetis54.png" alt="Logotipo del CETis 54">
+    <h1>Las drogas: qué son y qué hacen</h1>
+    <p>Proyecto Web del equipo 5</p>
+    <p>CETis 54 “Guadalupe Victoria” · Programación 5° DP</p>
+  </header>
+
+  <!-- Menú para moverse por las secciones -->
+  <nav>
+    <a href="#introduccion">Introducción</a>
+    <a href="#vapeadores">Vapeadores</a>
+    <a href="#efectos">Efectos</a>
+    <a href="#benzodiacepinas">Benzodiacepinas</a>
+    <a href="#prevencion">Prevención</a>
+    <a href="#conclusion">Conclusión</a>
+    <a href="#opinion">Opinión</a>
+    <a href="#fuentes">Fuentes</a>
+    <a href="#formulario">Formulario</a>
+  </nav>
+
+  <main>
+
+    <section>
+      <h2>Datos del proyecto</h2>
+      <p><b>Submódulo:</b> Construye Aplicaciones Web</p>
+      <p><b>Docente:</b> Mtra. Ana Belem Moreno Hernández</p>
+      <p><b>Fecha de entrega:</b> <span class="pendiente">por confirmar</span></p>
+      <h3>Integrantes del equipo</h3>
+      <ul>
+        <li>Naomi Arellano García</li>
+        <li>Byron Barajas Gálvez</li>
+        <li>Fernanda Heras Guevara</li>
+        <li>Axel Martínez Cruz</li>
+        <li>Jonathan Zuriel Mendoza Sánchez</li>
+      </ul>
+    </section>
+
+    <section id="introduccion">
+      <h2>Introducción</h2>
+      <p>En este trabajo presentamos dos temas que le tocaron al equipo 5: vapeadores y benzodiacepinas.</p>
+      <p>Las sustancias psicoactivas pueden cambiar cómo funciona el cerebro. Sus efectos dependen de la sustancia, la cantidad y cada persona.</p>
+      <p>La información de esta página es para aprender. No reemplaza la orientación de un profesional de la salud.</p>
+    </section>
+
+    <section id="vapeadores">
+      <h2>Vapeadores: ¿neta son tóxicos?</h2>
+      <p>El vapeador calienta un líquido y produce un aerosol que se inhala. Ese aerosol no es solamente vapor de agua. Puede contener nicotina y otras sustancias.</p>
+      <p>La nicotina causa dependencia. De acuerdo con los CDC, puede afectar algunas funciones del cerebro que todavía se desarrolla durante la adolescencia, como la atención y el aprendizaje.</p>
+      <img src="img/imagen1.jpg" alt="Dibujo que muestra cómo un vapeador calienta el líquido y produce aerosol">
+      <p><small>Imagen informativa sobre las partes de un vapeador.</small></p>
+
+      <h3>Partes principales</h3>
+      <table>
+        <tr>
+          <th>Parte</th>
+          <th>Qué hace</th>
+        </tr>
+        <tr>
+          <td>Batería</td>
+          <td>Da energía al dispositivo.</td>
+        </tr>
+        <tr>
+          <td>Depósito</td>
+          <td>Guarda el líquido.</td>
+        </tr>
+        <tr>
+          <td>Resistencia</td>
+          <td>Calienta el líquido.</td>
+        </tr>
+        <tr>
+          <td>Boquilla</td>
+          <td>Por ahí se inhala el aerosol.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="efectos">
+      <h2>Posibles efectos del vapeo</h2>
+      <p>Los productos pueden ser diferentes y no todas las personas tienen la misma exposición. Algunos efectos que se pueden presentar son tos, irritación, mareo o falta de aire.</p>
+      <img src="img/imagen2.png" alt="Dibujo sobre algunas funciones del cerebro que puede afectar la nicotina">
+      <p><small>La nicotina puede afectar la atención, el aprendizaje, el estado de ánimo y el control de impulsos.</small></p>
+
+      <h3>Rumores y datos</h3>
+      <table>
+        <tr>
+          <th>Lo que se escucha</th>
+          <th>Información</th>
+        </tr>
+        <tr>
+          <td>“Solo es vapor de agua”.</td>
+          <td>El aerosol puede contener nicotina y otras sustancias.</td>
+        </tr>
+        <tr>
+          <td>“Si tiene sabor, es seguro”.</td>
+          <td>El sabor no significa que el producto sea seguro.</td>
+        </tr>
+        <tr>
+          <td>“Todos los vapeadores son iguales”.</td>
+          <td>Los líquidos y dispositivos pueden variar.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="benzodiacepinas">
+      <h2>Benzodiacepinas: ¡no son un juego!</h2>
+      <p>Las benzodiacepinas son medicamentos que deben usarse con receta y seguimiento médico. Algunos ejemplos son diazepam, clonazepam y alprazolam.</p>
+      <p>Pueden causar sueño, mareo o dificultad para coordinarse. Mezclarlas con alcohol u opioides puede ser muy peligroso. No se debe cambiar o dejar un tratamiento sin hablar con el profesional que lo indicó.</p>
+      <img src="img/imagen3.bmp" alt="Dibujo sobre el uso médico y los riesgos de usar benzodiacepinas sin supervisión">
+      <p><small>Un medicamento recetado no debe compartirse con otras personas.</small></p>
+
+      <h3>Qué hacer en distintas situaciones</h3>
+      <table>
+        <tr>
+          <th>Situación</th>
+          <th>Qué hacer</th>
+        </tr>
+        <tr>
+          <td>Te recetaron un medicamento.</td>
+          <td>Sigue las indicaciones y pregunta si tienes dudas.</td>
+        </tr>
+        <tr>
+          <td>Alguien te ofrece una pastilla.</td>
+          <td>No la tomes. Pide orientación a una persona adulta o a personal de salud.</td>
+        </tr>
+        <tr>
+          <td>Quieres dejar el tratamiento.</td>
+          <td>Habla primero con quien te lo recetó.</td>
+        </tr>
+        <tr>
+          <td>Alguien no despierta o respira lentamente.</td>
+          <td>Llama a emergencias y no dejes sola a la persona.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="prevencion">
+      <h2>Prevención y apoyo</h2>
+      <ol>
+        <li>Revisar quién publica la información y cuándo.</li>
+        <li>No compartir medicamentos recetados.</li>
+        <li>Hablar con una persona adulta de confianza si hay dudas.</li>
+        <li>Buscar ayuda médica ante una emergencia.</li>
+      </ol>
+      <p>En México se puede llamar a Línea de la Vida para recibir orientación:</p>
+      <p><b>800 911 2000</b></p>
+      <p><a href="https://www.gob.mx/conasama/articulos/linea-de-la-vida-800-911-2000">Información de Línea de la Vida</a></p>
+
+      <h3>Videos de la SEP</h3>
+      <p>Si los videos no aparecen, revisa que haya conexión a internet o abre el enlace.</p>
+      <p>Panorama general:</p>
+      <iframe src="https://www.youtube-nocookie.com/embed/zdBeYHUjtNw" title="Video de la SEP sobre prevención" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p><a href="https://www.youtube.com/watch?v=zdBeYHUjtNw">Abrir video en YouTube</a></p>
+
+      <p>Vapeadores:</p>
+      <iframe src="https://www.youtube-nocookie.com/embed/ybgL8llhXgY" title="Video de la SEP sobre vapeadores" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p><a href="https://www.youtube.com/watch?v=ybgL8llhXgY">Abrir video en YouTube</a></p>
+
+      <p>Benzodiacepinas:</p>
+      <iframe src="https://www.youtube-nocookie.com/embed/eK4iG9xTsgs" title="Video de la SEP sobre benzodiacepinas" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p><a href="https://www.youtube.com/watch?v=eK4iG9xTsgs">Abrir video en YouTube</a></p>
+
+      <h3>Audio del equipo</h3>
+      <p class="pendiente">Falta grabar el audio del equipo y agregarlo aquí.</p>
+    </section>
+
+    <section id="conclusion">
+      <h2>Conclusión</h2>
+      <p>Los vapeadores pueden producir un aerosol con nicotina y otras sustancias. Las benzodiacepinas son medicamentos y necesitan receta y seguimiento.</p>
+      <p class="aviso">Agreguen aquí una conclusión escrita por todo el equipo.</p>
+    </section>
+
+    <section id="opinion">
+      <h2>Opinión del equipo</h2>
+      <p class="aviso">Escriban qué aprendieron y qué les pareció hacer este proyecto, usando sus propias palabras.</p>
+      <h3>Opiniones personales</h3>
+      <p>Naomi: falta escribir su opinión.</p>
+      <p>Byron: falta escribir su opinión.</p>
+      <p>Fernanda: falta escribir su opinión.</p>
+      <p>Axel: falta escribir su opinión.</p>
+      <p>Jonathan: falta escribir su opinión.</p>
+    </section>
+
+    <section id="fuentes">
+      <h2>Fuentes consultadas</h2>
+      <ul>
+        <li><a href="https://estrategiaenelaula.sep.gob.mx/storage/recursos/2023/04/xSeNdoG78A-Guia_docentes_170423.pdf">Guía para docentes de la SEP</a>, temas de vapeadores y benzodiacepinas.</li>
+        <li><a href="https://www.cdc.gov/tobacco/e-cigarettes/health-effects.html">CDC: efectos del vapeo</a>.</li>
+        <li><a href="https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class">FDA: uso seguro de benzodiacepinas</a>.</li>
+        <li><a href="https://www.gob.mx/conasama/articulos/linea-de-la-vida-800-911-2000">Línea de la Vida</a>.</li>
+      </ul>
+    </section>
+
+    <section id="formulario">
+      <h2>Formulario de opinión</h2>
+      <p>Este formulario necesita una cuenta de Formspree para poder enviar respuestas por correo.</p>
+      <p class="aviso">Cuando tengan su enlace de Formspree, agréguenlo en el atributo action de la etiqueta form.</p>
+      <form>
+        <label for="tema">¿Qué tema te pareció más interesante?</label>
+        <select id="tema" name="tema">
+          <option>Vapeadores</option>
+          <option>Benzodiacepinas</option>
+          <option>Prevención</option>
+        </select>
+
+        <label for="comentario">Comentario</label>
+        <textarea id="comentario" name="comentario" rows="4"></textarea>
+
+        <button type="submit" disabled>Enviar (falta configurar)</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Proyecto Web · Equipo 5 · CETis 54</p>
+  </footer>
+
+</body>
+</html>
