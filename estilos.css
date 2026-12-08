@@ -1,0 +1,140 @@
+/* Estilos sencillos para todas las páginas */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eeeeee;
+  color: #222222;
+  margin: 0;
+  line-height: 1.5;
+}
+
+header {
+  background-color: white;
+  text-align: center;
+  padding: 15px;
+  border-bottom: 4px solid #762344;
+}
+
+.brand {
+  color: #222222;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 60px;
+  vertical-align: middle;
+}
+
+nav {
+  background-color: #e5e5e5;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  display: inline-block;
+  margin: 5px;
+  color: #591a32;
+}
+
+main {
+  width: 90%;
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+h1, h2, h3 {
+  color: #762344;
+}
+
+section, .panel {
+  background-color: white;
+  border: 1px solid #cccccc;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #777777;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #eeeeee;
+}
+
+iframe {
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  border: 0;
+}
+
+.card {
+  background-color: #fafafa;
+  border: 1px solid #cccccc;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+.notice, .callout {
+  background-color: #f5f0f2;
+  border-left: 4px solid #762344;
+  padding: 10px;
+  margin: 15px 0;
+}
+
+.warning {
+  background-color: #fff4ef;
+}
+
+.pending {
+  background-color: #fff4d6;
+  color: #704600;
+  padding: 3px;
+}
+
+.details div {
+  border-bottom: 1px solid #dddddd;
+  padding: 6px 0;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 95%;
+  max-width: 500px;
+  padding: 8px;
+  margin: 6px 0 12px;
+  font-family: Arial, sans-serif;
+}
+
+button, .button {
+  padding: 8px 12px;
+  background-color: #762344;
+  color: white;
+  border: 0;
+  text-decoration: none;
+}
+
+footer {
+  background-color: #e5e5e5;
+  text-align: center;
+  padding: 12px;
+  border-top: 3px solid #762344;
+}

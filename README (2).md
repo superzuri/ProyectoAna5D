@@ -1,0 +1,1 @@
+Los tres videos educativos están insertados desde el portal de sesiones de la SEP mediante reproductores de YouTube. Se enlazan desde contenido4.html; por eso no hay archivos de video duplicados dentro de esta carpeta.
