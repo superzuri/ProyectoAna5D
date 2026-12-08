@@ -138,3 +138,69 @@ footer {
   padding: 12px;
   border-top: 3px solid #762344;
 }
+
+/* Tamaños diferentes para títulos y texto */
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p, li {
+  font-size: 1rem;
+}
+
+/* Borde y alineación para las imágenes de las figuras */
+figure {
+  margin: 14px auto;
+}
+
+figure img {
+  display: block;
+  margin: 0 auto;
+  padding: 4px;
+  border: 2px solid #762344;
+  background-color: white;
+}
+
+figcaption {
+  margin-top: 8px;
+  color: #444444;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Texto en movimiento de izquierda a derecha */
+.marquesina {
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 8px 0;
+  color: #591a32;
+  background-color: #f5f0f2;
+  border-bottom: 1px solid #cccccc;
+  font-weight: bold;
+}
+
+.marquesina span {
+  display: inline-block;
+  animation: pasar 14s linear infinite;
+}
+
+@keyframes pasar {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100vw); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquesina span {
+    animation: none;
+    display: block;
+    text-align: center;
+  }
+}
