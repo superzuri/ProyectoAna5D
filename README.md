@@ -1,1 +1,1 @@
-Graben el guion como audio-equipo5.mp3 y agréguenlo en esta carpeta. Después, en contenido4.html, sustituyan el aviso pendiente por un reproductor HTML con source audio/audio-equipo5.mp3.
+logo-cetis54.png se recortó de la imagen de asignación compartida por el equipo. imagen1.jpg, imagen2.png e imagen3.bmp son diagramas educativos creados para este sitio; consulta las fuentes de contenido en biblio.html.
